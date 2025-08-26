@@ -3,6 +3,8 @@
 
 A modern web application for browsing, searching, and saving your favorite recipes. Built with React, Vite, and Tailwind CSS.
 
+![App Screenshot](./public/2.png)
+
 
 ## Features
 
